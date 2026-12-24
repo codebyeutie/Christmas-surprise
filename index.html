@@ -1,194 +1,238 @@
 
-```html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Merry Christmas from eutie 💜</title>
+<title>A Christmas Gift from eutie 💜</title>
 
 <style>
-* {
-    box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
     margin: 0;
-    min-height: 100vh;
-    font-family: Georgia, serif;
-    color: #fff8e9;
-    background: radial-gradient(circle at top, #28533e, #10251d, #07130f);
-}
-
-.snow {
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    overflow: hidden;
-}
-
-.snow span {
-    position: absolute;
-    top: -20px;
-    color: white;
-    animation: fall linear infinite;
-}
-
-@keyframes fall {
-    to {
-        transform: translateY(110vh) rotate(360deg);
-    }
+    background: #f8efe0;
+    color: #244436;
+    font-family: Arial, sans-serif;
+    padding: 20px 12px;
 }
 
 .container {
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 25px 15px;
-}
-
-.card {
-    width: 100%;
-    max-width: 560px;
-    padding: 35px 25px;
-    text-align: center;
-    border: 1px solid #d9bd7b;
+    max-width: 650px;
+    margin: auto;
+    background: #fffefa;
     border-radius: 25px;
-    background: #17382bed;
-    box-shadow: 0 20px 60px #0008;
+    overflow: hidden;
+    box-shadow: 0 8px 30px #0001;
+    border: 1px solid #e6dbc7;
 }
 
-.top {
-    color: #f2d58d;
-    letter-spacing: 3px;
+.hero {
+    min-height: 340px;
+    padding: 35px 20px;
+    background:
+    linear-gradient(#160d0ba0,#160d0b80),
+    radial-gradient(circle at 50% 30%, #a76c37, #53251f 55%, #10271d);
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.hero .small {
+    letter-spacing: 4px;
     font-size: 12px;
+    font-weight: bold;
 }
 
-.tree {
-    font-size: 48px;
-    margin: 20px;
+.envelope {
+    font-size: 85px;
+    margin: 15px 0;
 }
 
-h1 {
-    color: #f2d58d;
-    font-size: clamp(34px, 8vw, 50px);
+.hero h2 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-style: italic;
     font-weight: normal;
 }
 
-p {
-    font-size: 16px;
-    line-height: 1.8;
+.content { padding: 35px; }
+
+.label {
+    color: #a9823e;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    text-transform: uppercase;
 }
 
-input {
+h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 9vw, 65px);
+    line-height: 1.05;
+    font-weight: normal;
+    margin: 25px 0;
+    color: #183f30;
+}
+
+h1 em { color: #922d43; }
+
+p {
+    color: #62675f;
+    font-size: 17px;
+    line-height: 1.85;
+}
+
+input, textarea {
     width: 100%;
-    padding: 15px;
-    border-radius: 12px;
-    border: none;
-    margin: 15px 0;
+    padding: 17px;
+    border: 1px solid #d8d1c2;
+    border-radius: 15px;
+    margin: 12px 0;
     font-size: 16px;
+    background: #fffefa;
+    font-family: Arial, sans-serif;
 }
 
 button {
-    padding: 14px 24px;
+    width: 100%;
+    padding: 19px;
     border: none;
-    border-radius: 30px;
-    background: linear-gradient(135deg, #f3d994, #c99b4e);
-    color: #263126;
-    font-size: 15px;
+    border-radius: 15px;
+    background: linear-gradient(120deg,#a32e48,#742039);
+    color: white;
+    font-size: 17px;
     font-weight: bold;
     cursor: pointer;
+    margin-top: 10px;
+    box-shadow: 0 7px 18px #8b294022;
+}
+
+button:hover { opacity: .9; }
+button:disabled { opacity: .6; cursor: wait; }
+
+.small-note {
+    text-align: center;
+    font-size: 13px;
+    color: #85877e;
+    line-height: 1.7;
+    margin-top: 18px;
 }
 
 #letter {
     display: none;
-    margin-top: 30px;
+    margin-top: 35px;
     animation: appear 1s ease;
 }
 
 @keyframes appear {
-    from {
-        opacity: 0;
-        transform: translateY(15px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+    from {opacity:0; transform:translateY(15px);}
+    to {opacity:1; transform:translateY(0);}
 }
 
-.line {
+.divider {
     width: 75px;
     height: 1px;
-    background: #f2d58d;
+    background: #c6a45e;
     margin: 25px auto;
 }
 
-.wish {
-    color: #f2d58d;
-    font-style: italic;
+.wish-title {
+    text-align: center;
+    color: #a9823e;
+    letter-spacing: 2px;
+    font-weight: bold;
 }
 
 .signature {
-    color: #f2d58d;
-    font-size: 23px;
+    text-align: center;
+    color: #8c3047;
+    font-family: Georgia, serif;
     font-style: italic;
-    margin-top: 20px;
+    font-size: 23px;
+}
+
+.reply-section {
+    margin-top: 40px;
+    padding-top: 25px;
+    border-top: 1px solid #e7dfd0;
 }
 
 .footer {
-    margin-top: 30px;
-    color: #f2d58d;
+    background: #173e30;
+    color: #e6c77f;
+    text-align: center;
+    padding: 25px;
     letter-spacing: 3px;
-    font-size: 11px;
+    font-size: 12px;
+}
+
+#status {
+    text-align: center;
+    font-size: 14px;
 }
 </style>
 </head>
 
 <body>
 
-<div class="snow" id="snow"></div>
-
 <div class="container">
-<div class="card">
 
-<div class="top">A LITTLE CHRISTMAS SURPRISE</div>
+<section class="hero">
+    <div class="small">✦ A LITTLE CHRISTMAS MAGIC ✦</div>
 
-<div class="tree">🎄</div>
+    <div>
+        <div class="envelope">💌</div>
+        <h2>"May the coming year be full of things that make your heart smile."</h2>
+    </div>
 
-<h1>Merry Christmas!</h1>
+    <div>Christmas 2026 · Hello 2027</div>
+</section>
+
+<section class="content">
+
+<div class="label">✦ A CHRISTMAS GIFT FROM EUTIE</div>
+
+<h1>A little Christmas <em>magic.</em></h1>
 
 <p>
-Someone special deserves a little Christmas magic.<br>
-First, tell me your beautiful name...
+To my wonderful friends: you have made this year meaningful.
+Before we turn the page to 2027, I have one little Christmas
+gift for you.
 </p>
 
 <form id="nameForm">
 
+<label><strong>Your beautiful name</strong></label>
+
 <input
 type="text"
 id="visitorName"
-placeholder="Type your beautiful name 💜"
+placeholder="✍ Type your beautiful name"
 maxlength="45"
 required
 >
 
-<br>
-
 <button type="submit">
-Open My Christmas Letter 🎁
+✉ Open my Christmas gift ✦
 </button>
 
 </form>
 
+<p class="small-note">
+No sign-up required. Enter your name to open your personal Christmas letter.
+</p>
+
 <div id="letter">
 
-<div class="line"></div>
+<div class="divider"></div>
 
-<h1 id="greeting" style="font-size:35px;"></h1>
+<h1 id="greeting" style="font-size:38px;"></h1>
 
-<p>Dear <span id="dearName"></span>,</p>
+<p>Dear <strong id="dearName"></strong>,</p>
 
 <p>
 As another year comes to an end, I hope this Christmas
@@ -210,11 +254,11 @@ May your ambitions find direction, your efforts bear fruit
 and your heart always find peace.
 </p>
 
-<div class="line"></div>
+<div class="divider"></div>
 
-<p class="wish">
+<div class="wish-title">
 ✦ MY WISH FOR YOUR 2027 ✦
-</p>
+</div>
 
 <p>
 May 2027 be a year of answered prayers, meaningful progress,
@@ -232,45 +276,87 @@ I'm grateful our paths met.
 Merry Christmas and a prosperous New Year! ❤️
 </strong></p>
 
-<div class="line"></div>
+<div class="divider"></div>
 
 <div class="signature">
 With love and warm wishes,<br>
 eutie 💜
 </div>
 
-<p>Christmas 2026 · Hello 2027</p>
+<div class="reply-section">
+
+<h2 style="font-family:Georgia;color:#244436;">
+Leave me a Christmas message 💌
+</h2>
+
+<p>
+Have something you'd like to tell me?
+Leave a special Christmas wish, encouragement,
+funny memory or a little anonymous message.
+</p>
+
+<form
+id="messageForm"
+action="https://formspree.io/f/xoewyaor"
+method="POST"
+>
+
+<input
+type="hidden"
+name="_subject"
+value="A Christmas message for eutie 💜"
+>
+
+<label><strong>Your name (optional)</strong></label>
+
+<input
+type="text"
+name="sender_name"
+placeholder="Leave blank to remain anonymous"
+maxlength="45"
+>
+
+<label><strong>Your message</strong></label>
+
+<textarea
+name="message"
+placeholder="Write your heartfelt message here..."
+rows="6"
+maxlength="2000"
+required
+></textarea>
+
+<button type="submit">
+Send my Christmas message ❤️
+</button>
+
+</form>
+
+<p id="status" aria-live="polite"></p>
+
+<p class="small-note">
+Your message is intended for eutie.
+You may leave your name blank to remain anonymous.
+Please avoid sharing private information.
+</p>
 
 </div>
+</div>
+</section>
 
-<div class="footer">
+<footer class="footer">
 JOY • PEACE • LOVE
-</div>
+<br><br>
+Christmas 2026 · eutie 💜
+</footer>
 
-</div>
 </div>
 
 <script>
 
-// Falling snowflakes
-const snow = document.getElementById("snow");
+document.getElementById("nameForm").addEventListener("submit", function(e) {
 
-for (let i = 0; i < 40; i++) {
-    const flake = document.createElement("span");
-
-    flake.textContent = "❄";
-    flake.style.left = Math.random() * 100 + "%";
-    flake.style.fontSize = (8 + Math.random() * 14) + "px";
-    flake.style.animationDuration = (7 + Math.random() * 10) + "s";
-    flake.style.animationDelay = (-Math.random() * 15) + "s";
-
-    snow.appendChild(flake);
-}
-
-// Personalized Christmas letter
-document.getElementById("nameForm").addEventListener("submit", function(event) {
-
-    event.preventDefault();
+    e.preventDefault();
 
     const name = document.getElementById("visitorName").value.trim();
 
@@ -291,8 +377,56 @@ document.getElementById("nameForm").addEventListener("submit", function(event) {
 
 });
 
+document.getElementById("messageForm").addEventListener("submit", async function(e) {
+
+    e.preventDefault();
+
+    const form = this;
+    const status = document.getElementById("status");
+    const button = form.querySelector("button");
+
+    button.disabled = true;
+    button.textContent = "Sending...";
+
+    status.textContent = "";
+
+    try {
+
+        const response = await fetch(form.action, {
+            method: "POST",
+            body: new FormData(form),
+            headers: {
+                "Accept": "application/json"
+            }
+        });
+
+        if (response.ok) {
+
+            status.textContent = "Your Christmas message has been sent successfully! ❤️";
+            status.style.color = "green";
+            form.reset();
+
+        } else {
+
+            status.textContent = "Message not sent. Please check your email verification and try again.";
+            status.style.color = "red";
+
+        }
+
+    } catch(error) {
+
+        status.textContent = "Connection error. Please try again.";
+        status.style.color = "red";
+
+    }
+
+    button.disabled = false;
+    button.textContent = "Send my Christmas message ❤️";
+
+});
+
 </script>
 
 </body>
 </html>
-```
+
