@@ -1,63 +1,298 @@
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#10251d">
-<title>A Christmas Surprise 🎄</title>
+<title>Merry Christmas from eutie 💜</title>
+
 <style>
-:root{--gold:#f4d58d;--cream:#fff8e9;--red:#a83242;--green:#10251d}
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;color:var(--cream);font-family:Georgia,serif;background:radial-gradient(circle at top,#28533e 0,#10251d 52%,#07130f 100%);overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.24;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:37px 37px;animation:twinkle 4s ease-in-out infinite alternate}
-@keyframes twinkle{from{opacity:.12}to{opacity:.34}}
-.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden}
-.snow span{position:absolute;top:-10px;color:#fff;animation:fall linear infinite;opacity:.8}
-@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
-.wrap{min-height:100vh;display:grid;place-items:center;padding:28px 16px;position:relative}
-.card{width:min(100%,520px);text-align:center;padding:38px 25px 34px;border:1px solid #d9bd7b88;border-radius:28px;background:linear-gradient(145deg,#17382bdc,#0c211bdc);box-shadow:0 25px 80px #0008;position:relative;overflow:hidden}
-.card:before{content:"";position:absolute;inset:9px;border:1px solid #d9bd7b55;border-radius:21px;pointer-events:none}
-.eyebrow{letter-spacing:4px;text-transform:uppercase;color:var(--gold);font:11px Arial,sans-serif}
-.tree{font-size:48px;margin:18px 0 8px;filter:drop-shadow(0 5px 12px #0008)}
-h1{font-size:clamp(38px,10vw,58px);line-height:1.02;margin:10px 0;color:var(--gold);font-weight:normal}
-.subtitle{font:13px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#e7d8b7}
-p{font-size:17px;line-height:1.7;color:#f7efdf}
-button{border:0;border-radius:999px;padding:15px 25px;background:linear-gradient(135deg,#f3d994,#c99b4e);color:#263126;font-weight:bold;font-size:15px;cursor:pointer;box-shadow:0 8px 24px #0005;margin-top:15px}
-button:active{transform:scale(.98)}
-.message{display:none;margin-top:25px;animation:appear .8s ease both}
-.message.show{display:block}
-@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-.rule{height:1px;width:70px;background:var(--gold);margin:22px auto}
-.sign{font-size:22px;color:var(--gold);font-style:italic;margin-top:18px}
-.footer{font:11px Arial,sans-serif;letter-spacing:2px;color:#c7b995;margin-top:27px}
-.music-note{font:12px Arial,sans-serif;color:#c9c0a9;margin-top:12px}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    color: #fff8e9;
+    background: radial-gradient(circle at top, #28533e, #10251d, #07130f);
+}
+
+.snow {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.snow span {
+    position: absolute;
+    top: -20px;
+    color: white;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+}
+
+.card {
+    width: 100%;
+    max-width: 560px;
+    padding: 35px 25px;
+    text-align: center;
+    border: 1px solid #d9bd7b;
+    border-radius: 25px;
+    background: #17382bed;
+    box-shadow: 0 20px 60px #0008;
+}
+
+.top {
+    color: #f2d58d;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.tree {
+    font-size: 48px;
+    margin: 20px;
+}
+
+h1 {
+    color: #f2d58d;
+    font-size: clamp(34px, 8vw, 50px);
+    font-weight: normal;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border-radius: 12px;
+    border: none;
+    margin: 15px 0;
+    font-size: 16px;
+}
+
+button {
+    padding: 14px 24px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #f3d994, #c99b4e);
+    color: #263126;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#letter {
+    display: none;
+    margin-top: 30px;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.line {
+    width: 75px;
+    height: 1px;
+    background: #f2d58d;
+    margin: 25px auto;
+}
+
+.wish {
+    color: #f2d58d;
+    font-style: italic;
+}
+
+.signature {
+    color: #f2d58d;
+    font-size: 23px;
+    font-style: italic;
+    margin-top: 20px;
+}
+
+.footer {
+    margin-top: 30px;
+    color: #f2d58d;
+    letter-spacing: 3px;
+    font-size: 11px;
+}
 </style>
 </head>
+
 <body>
+
 <div class="snow" id="snow"></div>
-<main class="wrap">
-<section class="card">
-<div class="eyebrow">A little holiday surprise</div>
+
+<div class="container">
+<div class="card">
+
+<div class="top">A LITTLE CHRISTMAS SURPRISE</div>
+
 <div class="tree">🎄</div>
-<h1>Merry<br>Christmas!</h1>
-<div class="subtitle">A wish made just for you</div>
-<p>There's a little Christmas magic waiting for you…</p>
-<button id="open">🎁 Open your Christmas surprise</button>
-<div class="message" id="message">
-<div class="rule"></div>
-<p>May your days be filled with laughter, your home with warmth, and your heart with peace. May the coming year bring fresh opportunities, beautiful memories and countless reasons to smile.</p>
-<p>Thank you for being part of my year. I hope this season treats you kindly and brings you everything good. ❤️</p>
-<div class="rule"></div>
-<div class="sign">With love, eutie 💜</div>
+
+<h1>Merry Christmas!</h1>
+
+<p>
+Someone special deserves a little Christmas magic.<br>
+First, tell me your beautiful name...
+</p>
+
+<form id="nameForm">
+
+<input
+type="text"
+id="visitorName"
+placeholder="Type your beautiful name 💜"
+maxlength="45"
+required
+>
+
+<br>
+
+<button type="submit">
+Open My Christmas Letter 🎁
+</button>
+
+</form>
+
+<div id="letter">
+
+<div class="line"></div>
+
+<h1 id="greeting" style="font-size:35px;"></h1>
+
+<p>Dear <span id="dearName"></span>,</p>
+
+<p>
+As another year comes to an end, I hope this Christmas
+reminds you of how far you've come, how much you've grown
+and how many beautiful possibilities still lie ahead.
+</p>
+
+<p>
+May you never lose the courage to dream, the strength to
+overcome challenges or the kindness that makes you special.
+Life may not always go as planned, but every new day brings
+another opportunity to learn, grow and become better.
+</p>
+
+<p>
+May 2027 open new doors, bring genuine friendships,
+unexpected blessings and countless reasons to smile.
+May your ambitions find direction, your efforts bear fruit
+and your heart always find peace.
+</p>
+
+<div class="line"></div>
+
+<p class="wish">
+✦ MY WISH FOR YOUR 2027 ✦
+</p>
+
+<p>
+May 2027 be a year of answered prayers, meaningful progress,
+good health, beautiful memories and opportunities beyond
+your imagination.
+</p>
+
+<p>
+Thank you for being part of my journey. Whether we shared
+laughter, conversations, memories or simply crossed paths,
+I'm grateful our paths met.
+</p>
+
+<p><strong>
+Merry Christmas and a prosperous New Year! ❤️
+</strong></p>
+
+<div class="line"></div>
+
+<div class="signature">
+With love and warm wishes,<br>
+eutie 💜
 </div>
-<div class="footer">JOY • PEACE • LOVE</div>
-<div class="music-note">✨ Sending you warm wishes this Christmas ✨</div>
-</section>
-</main>
+
+<p>Christmas 2026 · Hello 2027</p>
+
+</div>
+
+<div class="footer">
+JOY • PEACE • LOVE
+</div>
+
+</div>
+</div>
+
 <script>
-const snow=document.getElementById('snow');
-for(let i=0;i<42;i++){const f=document.createElement('span');f.textContent='❄';f.style.left=Math.random()*100+'%';f.style.fontSize=(8+Math.random()*13)+'px';f.style.animationDuration=(7+Math.random()*10)+'s';f.style.animationDelay=(-Math.random()*15)+'s';snow.appendChild(f)}
-document.getElementById('open').addEventListener('click',function(){document.getElementById('message').classList.add('show');this.textContent='A little Christmas love for you ❤️';this.disabled=true;});
+
+// Falling snowflakes
+const snow = document.getElementById("snow");
+
+for (let i = 0; i < 40; i++) {
+    const flake = document.createElement("span");
+
+    flake.textContent = "❄";
+    flake.style.left = Math.random() * 100 + "%";
+    flake.style.fontSize = (8 + Math.random() * 14) + "px";
+    flake.style.animationDuration = (7 + Math.random() * 10) + "s";
+    flake.style.animationDelay = (-Math.random() * 15) + "s";
+
+    snow.appendChild(flake);
+}
+
+// Personalized Christmas letter
+document.getElementById("nameForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const name = document.getElementById("visitorName").value.trim();
+
+    if (!name) return;
+
+    document.getElementById("greeting").textContent =
+        "Merry Christmas, " + name + "! 🎄";
+
+    document.getElementById("dearName").textContent = name;
+
+    document.getElementById("letter").style.display = "block";
+
+    this.style.display = "none";
+
+    document.getElementById("letter").scrollIntoView({
+        behavior: "smooth"
+    });
+
+});
+
 </script>
+
 </body>
 </html>
+```
